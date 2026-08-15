@@ -15,3 +15,4 @@ public class New{
     System.out.println("Pinging "+service + "on port"+port+"...ok");
     }
 }
+

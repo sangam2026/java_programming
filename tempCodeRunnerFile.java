@@ -1,17 +1,12 @@
-public class New{
-    public static void main(String [] args){
-        System.out.println("===Deployment Health checker===");
-         System.out.println("Arguments received : "+ args.length);
+import java.util.*;
+public class Variable{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter 0 or 1:");
+        int a=sc.nextInt();
+        int b=1-a;
+        System.out.println("The value is: "+b);
+        sc.close();
 
-    if (args.length==0){
-        System.out.println("Usage");
-        return;
-    }
-    for (int i=0;i<args.length;i++){
-        System.out.println("args[+i+]="+args[i]);
-    }
-    String service = args[0];
-    int port = Integer.parseInt(args[1]);
-    System.out.println("Pinging "+service + "on port"+port+"...ok");
     }
 }
